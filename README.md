@@ -1,6 +1,6 @@
-# Host CC – HostPanel Scripts & Tools
+# Host CC – CloudNexus Scripts & Tools
 
-This folder contains all scripts and documentation for the HostPanel project.
+This folder contains all scripts and documentation for the CloudNexus project.
 
 ---
 
@@ -44,7 +44,7 @@ This folder contains all scripts and documentation for the HostPanel project.
 
 ## 🔐 Dev Preview Server Credentials
 
-The HostPanel dev-preview server (`server/dev-preview.js`) uses environment variables:
+The CloudNexus dev-preview server (`server/dev-preview.js`) uses environment variables:
 
 ```powershell
 $env:DEV_USER = "admin"       # your username

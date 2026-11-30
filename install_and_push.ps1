@@ -1,4 +1,4 @@
-﻿# ============================================================
+# ============================================================
 #  install_and_push.ps1
 #  Installs Git (if needed) and pushes "host cc" folder to:
 #  https://github.com/jeshikoJ/host.git
@@ -17,7 +17,7 @@ if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
     Write-Host "Git already installed." -ForegroundColor Cyan
 }
 
-$repoRoot = "C:\Users\Jeshiko\Downloads\hostpanel\hostpanel"
+$repoRoot = "C:\Users\Jeshiko\Downloads\CloudNexus\CloudNexus"
 Set-Location -Path $repoRoot
 
 git checkout main 2>$null
@@ -32,8 +32,8 @@ Write-Host "Pushing to GitHub..." -ForegroundColor Yellow
 git push origin main
 
 if ($LASTEXITCODE -eq 0) {
-    Write-Host "`n✅ Push succeeded!" -ForegroundColor Green
+    Write-Host "`n? Push succeeded!" -ForegroundColor Green
     Write-Host "View at: https://github.com/jeshikoJ/host/tree/main/host%20cc"
 } else {
-    Write-Host "`n❌ Push failed. Check credentials or SSH setup." -ForegroundColor Red
+    Write-Host "`n? Push failed. Check credentials or SSH setup." -ForegroundColor Red
 }
